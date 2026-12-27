@@ -1,0 +1,17 @@
+,estimate,low,high
+"visited homes, before minus after, kWh a year",619.745,303.445,925.148
+"visited homes, before minus after, % of use",5.217,2.585,7.695
+"visited homes, before minus after, EUR a year in CH",50.031,24.732,74.296
+"homes without a visit, same months, kWh a year",528.395,334.454,735.333
+"homes without a visit, same months, % of use",4.392,2.815,6.006
+"homes without a visit, same months, EUR a year in CH",40.892,25.394,58.62
+"the visit alone, kWh a year",91.35,-279.395,468.235
+"the visit alone, % of use",0.769,-2.4,3.808
+"the visit alone, EUR a year in CH",9.138,-23.486,38.849
+"the visit alone, EUR a year in AT",9.692,-19.629,36.773
+"the visit alone, EUR a year in DE",10.403,-23.892,42.347
+"the visit alone, EUR a year in FR",9.049,-20.191,35.975
+"the visit alone, EUR a year in IT",8.284,-23.553,36.905
+"the visit alone, mean of the % of each home",2.64,-0.182,5.406
+"the visit alone, homes above the median use, kWh",-179.656,-815.203,454.667
+"the visit alone, homes below the median use, kWh",394.812,55.523,724.377

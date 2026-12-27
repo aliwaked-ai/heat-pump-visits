@@ -1,0 +1,6 @@
+heapo_data.zip
+*.npz
+data/
+checks/
+env/
+__pycache__/

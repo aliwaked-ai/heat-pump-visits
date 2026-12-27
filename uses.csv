@@ -1,0 +1,451 @@
+use,case,country,worth
+Cooling above 22 °C,swiss_nuclear,CH,0.063
+Cooling above 22 °C,swiss_nuclear,AT,0.074
+Cooling above 22 °C,swiss_nuclear,DE,0.128
+Cooling above 22 °C,swiss_nuclear,FR,0.151
+Cooling above 22 °C,swiss_nuclear,IT,0.069
+Cooling above 22 °C,co2_250,CH,0.027
+Cooling above 22 °C,co2_250,AT,0.014
+Cooling above 22 °C,co2_250,DE,0.065
+Cooling above 22 °C,co2_250,FR,0.11
+Cooling above 22 °C,co2_250,IT,0.03
+Cooling above 22 °C,swiss_wind_10,CH,0.068
+Cooling above 22 °C,swiss_wind_10,AT,0.082
+Cooling above 22 °C,swiss_wind_10,DE,0.13
+Cooling above 22 °C,swiss_wind_10,FR,0.151
+Cooling above 22 °C,swiss_wind_10,IT,0.068
+Cooling above 22 °C,base,CH,0.069
+Cooling above 22 °C,base,AT,0.082
+Cooling above 22 °C,base,DE,0.13
+Cooling above 22 °C,base,FR,0.151
+Cooling above 22 °C,base,IT,0.067
+Cooling above 22 °C,co2_80,CH,0.146
+Cooling above 22 °C,co2_80,AT,0.191
+Cooling above 22 °C,co2_80,DE,0.241
+Cooling above 22 °C,co2_80,FR,0.198
+Cooling above 22 °C,co2_80,IT,0.173
+Cooling above 22 °C,sun_cheap,CH,0.045
+Cooling above 22 °C,sun_cheap,AT,0.019
+Cooling above 22 °C,sun_cheap,DE,0.049
+Cooling above 22 °C,sun_cheap,FR,0.065
+Cooling above 22 °C,sun_cheap,IT,0.048
+Cooling above 22 °C,swiss_pv_25,CH,0.089
+Cooling above 22 °C,swiss_pv_25,AT,0.068
+Cooling above 22 °C,swiss_pv_25,DE,0.129
+Cooling above 22 °C,swiss_pv_25,FR,0.147
+Cooling above 22 °C,swiss_pv_25,IT,0.078
+Cooling above 22 °C,rate_8,CH,0.157
+Cooling above 22 °C,rate_8,AT,0.198
+Cooling above 22 °C,rate_8,DE,0.245
+Cooling above 22 °C,rate_8,FR,0.178
+Cooling above 22 °C,rate_8,IT,0.188
+Cooling above 22 °C,hydrogen,CH,0.184
+Cooling above 22 °C,hydrogen,AT,0.228
+Cooling above 22 °C,hydrogen,DE,0.166
+Cooling above 22 °C,hydrogen,FR,0.27
+Cooling above 22 °C,hydrogen,IT,0.24
+Cooling above 22 °C,electric_30,CH,0.084
+Cooling above 22 °C,electric_30,AT,0.055
+Cooling above 22 °C,electric_30,DE,0.12
+Cooling above 22 °C,electric_30,FR,0.093
+Cooling above 22 °C,electric_30,IT,0.144
+Cooling above 22 °C,grid_x2,CH,0.076
+Cooling above 22 °C,grid_x2,AT,0.088
+Cooling above 22 °C,grid_x2,DE,0.111
+Cooling above 22 °C,grid_x2,FR,0.119
+Cooling above 22 °C,grid_x2,IT,0.072
+Cooling above 22 °C,wind_cheap,CH,0.058
+Cooling above 22 °C,wind_cheap,AT,0.053
+Cooling above 22 °C,wind_cheap,DE,0.164
+Cooling above 22 °C,wind_cheap,FR,0.24
+Cooling above 22 °C,wind_cheap,IT,0.062
+Cooling above 22 °C,french_nuclear_half,CH,0.066
+Cooling above 22 °C,french_nuclear_half,AT,0.066
+Cooling above 22 °C,french_nuclear_half,DE,0.127
+Cooling above 22 °C,french_nuclear_half,FR,0.095
+Cooling above 22 °C,french_nuclear_half,IT,0.071
+Cooling above 22 °C,sun_dear,CH,0.126
+Cooling above 22 °C,sun_dear,AT,0.235
+Cooling above 22 °C,sun_dear,DE,0.256
+Cooling above 22 °C,sun_dear,FR,0.229
+Cooling above 22 °C,sun_dear,IT,0.191
+Cooling above 22 °C,electric_0,CH,0.085
+Cooling above 22 °C,electric_0,AT,0.073
+Cooling above 22 °C,electric_0,DE,0.169
+Cooling above 22 °C,electric_0,FR,0.252
+Cooling above 22 °C,electric_0,IT,0.1
+"Offices, 8 to 18 h",swiss_nuclear,CH,0.822
+"Offices, 8 to 18 h",swiss_nuclear,AT,0.926
+"Offices, 8 to 18 h",swiss_nuclear,DE,0.845
+"Offices, 8 to 18 h",swiss_nuclear,FR,0.924
+"Offices, 8 to 18 h",swiss_nuclear,IT,0.812
+"Offices, 8 to 18 h",co2_250,CH,0.855
+"Offices, 8 to 18 h",co2_250,AT,0.903
+"Offices, 8 to 18 h",co2_250,DE,0.872
+"Offices, 8 to 18 h",co2_250,FR,0.935
+"Offices, 8 to 18 h",co2_250,IT,0.854
+"Offices, 8 to 18 h",swiss_wind_10,CH,0.825
+"Offices, 8 to 18 h",swiss_wind_10,AT,0.922
+"Offices, 8 to 18 h",swiss_wind_10,DE,0.845
+"Offices, 8 to 18 h",swiss_wind_10,FR,0.921
+"Offices, 8 to 18 h",swiss_wind_10,IT,0.812
+"Offices, 8 to 18 h",base,CH,0.825
+"Offices, 8 to 18 h",base,AT,0.92
+"Offices, 8 to 18 h",base,DE,0.846
+"Offices, 8 to 18 h",base,FR,0.921
+"Offices, 8 to 18 h",base,IT,0.812
+"Offices, 8 to 18 h",co2_80,CH,0.807
+"Offices, 8 to 18 h",co2_80,AT,0.952
+"Offices, 8 to 18 h",co2_80,DE,0.819
+"Offices, 8 to 18 h",co2_80,FR,0.917
+"Offices, 8 to 18 h",co2_80,IT,0.802
+"Offices, 8 to 18 h",sun_cheap,CH,0.808
+"Offices, 8 to 18 h",sun_cheap,AT,0.864
+"Offices, 8 to 18 h",sun_cheap,DE,0.819
+"Offices, 8 to 18 h",sun_cheap,FR,0.863
+"Offices, 8 to 18 h",sun_cheap,IT,0.814
+"Offices, 8 to 18 h",swiss_pv_25,CH,0.847
+"Offices, 8 to 18 h",swiss_pv_25,AT,0.922
+"Offices, 8 to 18 h",swiss_pv_25,DE,0.845
+"Offices, 8 to 18 h",swiss_pv_25,FR,0.925
+"Offices, 8 to 18 h",swiss_pv_25,IT,0.815
+"Offices, 8 to 18 h",rate_8,CH,0.797
+"Offices, 8 to 18 h",rate_8,AT,0.953
+"Offices, 8 to 18 h",rate_8,DE,0.817
+"Offices, 8 to 18 h",rate_8,FR,0.914
+"Offices, 8 to 18 h",rate_8,IT,0.794
+"Offices, 8 to 18 h",hydrogen,CH,0.824
+"Offices, 8 to 18 h",hydrogen,AT,0.834
+"Offices, 8 to 18 h",hydrogen,DE,0.837
+"Offices, 8 to 18 h",hydrogen,FR,0.827
+"Offices, 8 to 18 h",hydrogen,IT,0.831
+"Offices, 8 to 18 h",electric_30,CH,0.845
+"Offices, 8 to 18 h",electric_30,AT,0.893
+"Offices, 8 to 18 h",electric_30,DE,0.835
+"Offices, 8 to 18 h",electric_30,FR,0.915
+"Offices, 8 to 18 h",electric_30,IT,0.831
+"Offices, 8 to 18 h",grid_x2,CH,0.863
+"Offices, 8 to 18 h",grid_x2,AT,0.881
+"Offices, 8 to 18 h",grid_x2,DE,0.871
+"Offices, 8 to 18 h",grid_x2,FR,0.922
+"Offices, 8 to 18 h",grid_x2,IT,0.847
+"Offices, 8 to 18 h",wind_cheap,CH,0.822
+"Offices, 8 to 18 h",wind_cheap,AT,0.935
+"Offices, 8 to 18 h",wind_cheap,DE,0.869
+"Offices, 8 to 18 h",wind_cheap,FR,0.967
+"Offices, 8 to 18 h",wind_cheap,IT,0.809
+"Offices, 8 to 18 h",french_nuclear_half,CH,0.82
+"Offices, 8 to 18 h",french_nuclear_half,AT,0.923
+"Offices, 8 to 18 h",french_nuclear_half,DE,0.843
+"Offices, 8 to 18 h",french_nuclear_half,FR,0.891
+"Offices, 8 to 18 h",french_nuclear_half,IT,0.817
+"Offices, 8 to 18 h",sun_dear,CH,0.862
+"Offices, 8 to 18 h",sun_dear,AT,0.98
+"Offices, 8 to 18 h",sun_dear,DE,0.873
+"Offices, 8 to 18 h",sun_dear,FR,0.992
+"Offices, 8 to 18 h",sun_dear,IT,0.862
+"Offices, 8 to 18 h",electric_0,CH,0.824
+"Offices, 8 to 18 h",electric_0,AT,1.003
+"Offices, 8 to 18 h",electric_0,DE,0.889
+"Offices, 8 to 18 h",electric_0,FR,1.172
+"Offices, 8 to 18 h",electric_0,IT,0.832
+"Data centre, constant",swiss_nuclear,CH,1.0
+"Data centre, constant",swiss_nuclear,AT,1.0
+"Data centre, constant",swiss_nuclear,DE,1.0
+"Data centre, constant",swiss_nuclear,FR,1.0
+"Data centre, constant",swiss_nuclear,IT,1.0
+"Data centre, constant",co2_250,CH,1.0
+"Data centre, constant",co2_250,AT,1.0
+"Data centre, constant",co2_250,DE,1.0
+"Data centre, constant",co2_250,FR,1.0
+"Data centre, constant",co2_250,IT,1.0
+"Data centre, constant",swiss_wind_10,CH,1.0
+"Data centre, constant",swiss_wind_10,AT,1.0
+"Data centre, constant",swiss_wind_10,DE,1.0
+"Data centre, constant",swiss_wind_10,FR,1.0
+"Data centre, constant",swiss_wind_10,IT,1.0
+"Data centre, constant",base,CH,1.0
+"Data centre, constant",base,AT,1.0
+"Data centre, constant",base,DE,1.0
+"Data centre, constant",base,FR,1.0
+"Data centre, constant",base,IT,1.0
+"Data centre, constant",co2_80,CH,1.0
+"Data centre, constant",co2_80,AT,1.0
+"Data centre, constant",co2_80,DE,1.0
+"Data centre, constant",co2_80,FR,1.0
+"Data centre, constant",co2_80,IT,1.0
+"Data centre, constant",sun_cheap,CH,1.0
+"Data centre, constant",sun_cheap,AT,1.0
+"Data centre, constant",sun_cheap,DE,1.0
+"Data centre, constant",sun_cheap,FR,1.0
+"Data centre, constant",sun_cheap,IT,1.0
+"Data centre, constant",swiss_pv_25,CH,1.0
+"Data centre, constant",swiss_pv_25,AT,1.0
+"Data centre, constant",swiss_pv_25,DE,1.0
+"Data centre, constant",swiss_pv_25,FR,1.0
+"Data centre, constant",swiss_pv_25,IT,1.0
+"Data centre, constant",rate_8,CH,1.0
+"Data centre, constant",rate_8,AT,1.0
+"Data centre, constant",rate_8,DE,1.0
+"Data centre, constant",rate_8,FR,1.0
+"Data centre, constant",rate_8,IT,1.0
+"Data centre, constant",hydrogen,CH,1.0
+"Data centre, constant",hydrogen,AT,1.0
+"Data centre, constant",hydrogen,DE,1.0
+"Data centre, constant",hydrogen,FR,1.0
+"Data centre, constant",hydrogen,IT,1.0
+"Data centre, constant",electric_30,CH,1.0
+"Data centre, constant",electric_30,AT,1.0
+"Data centre, constant",electric_30,DE,1.0
+"Data centre, constant",electric_30,FR,1.0
+"Data centre, constant",electric_30,IT,1.0
+"Data centre, constant",grid_x2,CH,1.0
+"Data centre, constant",grid_x2,AT,1.0
+"Data centre, constant",grid_x2,DE,1.0
+"Data centre, constant",grid_x2,FR,1.0
+"Data centre, constant",grid_x2,IT,1.0
+"Data centre, constant",wind_cheap,CH,1.0
+"Data centre, constant",wind_cheap,AT,1.0
+"Data centre, constant",wind_cheap,DE,1.0
+"Data centre, constant",wind_cheap,FR,1.0
+"Data centre, constant",wind_cheap,IT,1.0
+"Data centre, constant",french_nuclear_half,CH,1.0
+"Data centre, constant",french_nuclear_half,AT,1.0
+"Data centre, constant",french_nuclear_half,DE,1.0
+"Data centre, constant",french_nuclear_half,FR,1.0
+"Data centre, constant",french_nuclear_half,IT,1.0
+"Data centre, constant",sun_dear,CH,1.0
+"Data centre, constant",sun_dear,AT,1.0
+"Data centre, constant",sun_dear,DE,1.0
+"Data centre, constant",sun_dear,FR,1.0
+"Data centre, constant",sun_dear,IT,1.0
+"Data centre, constant",electric_0,CH,1.0
+"Data centre, constant",electric_0,AT,1.0
+"Data centre, constant",electric_0,DE,1.0
+"Data centre, constant",electric_0,FR,1.0
+"Data centre, constant",electric_0,IT,1.0
+"Online video, 19 to 23 h",swiss_nuclear,CH,1.198
+"Online video, 19 to 23 h",swiss_nuclear,AT,1.317
+"Online video, 19 to 23 h",swiss_nuclear,DE,1.178
+"Online video, 19 to 23 h",swiss_nuclear,FR,1.413
+"Online video, 19 to 23 h",swiss_nuclear,IT,1.199
+"Online video, 19 to 23 h",co2_250,CH,1.16
+"Online video, 19 to 23 h",co2_250,AT,1.251
+"Online video, 19 to 23 h",co2_250,DE,1.161
+"Online video, 19 to 23 h",co2_250,FR,1.27
+"Online video, 19 to 23 h",co2_250,IT,1.167
+"Online video, 19 to 23 h",swiss_wind_10,CH,1.192
+"Online video, 19 to 23 h",swiss_wind_10,AT,1.321
+"Online video, 19 to 23 h",swiss_wind_10,DE,1.178
+"Online video, 19 to 23 h",swiss_wind_10,FR,1.424
+"Online video, 19 to 23 h",swiss_wind_10,IT,1.198
+"Online video, 19 to 23 h",base,CH,1.19
+"Online video, 19 to 23 h",base,AT,1.32
+"Online video, 19 to 23 h",base,DE,1.178
+"Online video, 19 to 23 h",base,FR,1.423
+"Online video, 19 to 23 h",base,IT,1.198
+"Online video, 19 to 23 h",co2_80,CH,1.244
+"Online video, 19 to 23 h",co2_80,AT,1.341
+"Online video, 19 to 23 h",co2_80,DE,1.19
+"Online video, 19 to 23 h",co2_80,FR,1.479
+"Online video, 19 to 23 h",co2_80,IT,1.229
+"Online video, 19 to 23 h",sun_cheap,CH,1.202
+"Online video, 19 to 23 h",sun_cheap,AT,1.252
+"Online video, 19 to 23 h",sun_cheap,DE,1.189
+"Online video, 19 to 23 h",sun_cheap,FR,1.244
+"Online video, 19 to 23 h",sun_cheap,IT,1.201
+"Online video, 19 to 23 h",swiss_pv_25,CH,1.232
+"Online video, 19 to 23 h",swiss_pv_25,AT,1.296
+"Online video, 19 to 23 h",swiss_pv_25,DE,1.178
+"Online video, 19 to 23 h",swiss_pv_25,FR,1.397
+"Online video, 19 to 23 h",swiss_pv_25,IT,1.196
+"Online video, 19 to 23 h",rate_8,CH,1.242
+"Online video, 19 to 23 h",rate_8,AT,1.358
+"Online video, 19 to 23 h",rate_8,DE,1.193
+"Online video, 19 to 23 h",rate_8,FR,1.521
+"Online video, 19 to 23 h",rate_8,IT,1.222
+"Online video, 19 to 23 h",hydrogen,CH,1.158
+"Online video, 19 to 23 h",hydrogen,AT,1.17
+"Online video, 19 to 23 h",hydrogen,DE,1.173
+"Online video, 19 to 23 h",hydrogen,FR,1.195
+"Online video, 19 to 23 h",hydrogen,IT,1.173
+"Online video, 19 to 23 h",electric_30,CH,1.238
+"Online video, 19 to 23 h",electric_30,AT,1.324
+"Online video, 19 to 23 h",electric_30,DE,1.19
+"Online video, 19 to 23 h",electric_30,FR,1.365
+"Online video, 19 to 23 h",electric_30,IT,1.201
+"Online video, 19 to 23 h",grid_x2,CH,1.228
+"Online video, 19 to 23 h",grid_x2,AT,1.27
+"Online video, 19 to 23 h",grid_x2,DE,1.213
+"Online video, 19 to 23 h",grid_x2,FR,1.29
+"Online video, 19 to 23 h",grid_x2,IT,1.226
+"Online video, 19 to 23 h",wind_cheap,CH,1.195
+"Online video, 19 to 23 h",wind_cheap,AT,1.371
+"Online video, 19 to 23 h",wind_cheap,DE,1.191
+"Online video, 19 to 23 h",wind_cheap,FR,1.497
+"Online video, 19 to 23 h",wind_cheap,IT,1.201
+"Online video, 19 to 23 h",french_nuclear_half,CH,1.178
+"Online video, 19 to 23 h",french_nuclear_half,AT,1.318
+"Online video, 19 to 23 h",french_nuclear_half,DE,1.181
+"Online video, 19 to 23 h",french_nuclear_half,FR,1.227
+"Online video, 19 to 23 h",french_nuclear_half,IT,1.192
+"Online video, 19 to 23 h",sun_dear,CH,1.22
+"Online video, 19 to 23 h",sun_dear,AT,1.302
+"Online video, 19 to 23 h",sun_dear,DE,1.162
+"Online video, 19 to 23 h",sun_dear,FR,1.421
+"Online video, 19 to 23 h",sun_dear,IT,1.192
+"Online video, 19 to 23 h",electric_0,CH,1.182
+"Online video, 19 to 23 h",electric_0,AT,1.113
+"Online video, 19 to 23 h",electric_0,DE,1.15
+"Online video, 19 to 23 h",electric_0,FR,0.972
+"Online video, 19 to 23 h",electric_0,IT,1.182
+"Home heating, office hours",swiss_nuclear,CH,1.512
+"Home heating, office hours",swiss_nuclear,AT,1.761
+"Home heating, office hours",swiss_nuclear,DE,1.481
+"Home heating, office hours",swiss_nuclear,FR,1.691
+"Home heating, office hours",swiss_nuclear,IT,1.511
+"Home heating, office hours",co2_250,CH,1.589
+"Home heating, office hours",co2_250,AT,1.725
+"Home heating, office hours",co2_250,DE,1.599
+"Home heating, office hours",co2_250,FR,1.786
+"Home heating, office hours",co2_250,IT,1.609
+"Home heating, office hours",swiss_wind_10,CH,1.501
+"Home heating, office hours",swiss_wind_10,AT,1.75
+"Home heating, office hours",swiss_wind_10,DE,1.477
+"Home heating, office hours",swiss_wind_10,FR,1.683
+"Home heating, office hours",swiss_wind_10,IT,1.5
+"Home heating, office hours",base,CH,1.497
+"Home heating, office hours",base,AT,1.751
+"Home heating, office hours",base,DE,1.481
+"Home heating, office hours",base,FR,1.684
+"Home heating, office hours",base,IT,1.5
+"Home heating, office hours",co2_80,CH,1.447
+"Home heating, office hours",co2_80,AT,1.781
+"Home heating, office hours",co2_80,DE,1.355
+"Home heating, office hours",co2_80,FR,1.598
+"Home heating, office hours",co2_80,IT,1.49
+"Home heating, office hours",sun_cheap,CH,1.487
+"Home heating, office hours",sun_cheap,AT,1.681
+"Home heating, office hours",sun_cheap,DE,1.493
+"Home heating, office hours",sun_cheap,FR,1.724
+"Home heating, office hours",sun_cheap,IT,1.546
+"Home heating, office hours",swiss_pv_25,CH,1.503
+"Home heating, office hours",swiss_pv_25,AT,1.769
+"Home heating, office hours",swiss_pv_25,DE,1.482
+"Home heating, office hours",swiss_pv_25,FR,1.711
+"Home heating, office hours",swiss_pv_25,IT,1.498
+"Home heating, office hours",rate_8,CH,1.407
+"Home heating, office hours",rate_8,AT,1.767
+"Home heating, office hours",rate_8,DE,1.344
+"Home heating, office hours",rate_8,FR,1.585
+"Home heating, office hours",rate_8,IT,1.463
+"Home heating, office hours",hydrogen,CH,1.429
+"Home heating, office hours",hydrogen,AT,1.443
+"Home heating, office hours",hydrogen,DE,1.427
+"Home heating, office hours",hydrogen,FR,1.461
+"Home heating, office hours",hydrogen,IT,1.451
+"Home heating, office hours",electric_30,CH,1.539
+"Home heating, office hours",electric_30,AT,1.732
+"Home heating, office hours",electric_30,DE,1.486
+"Home heating, office hours",electric_30,FR,1.761
+"Home heating, office hours",electric_30,IT,1.514
+"Home heating, office hours",grid_x2,CH,1.612
+"Home heating, office hours",grid_x2,AT,1.687
+"Home heating, office hours",grid_x2,DE,1.559
+"Home heating, office hours",grid_x2,FR,1.716
+"Home heating, office hours",grid_x2,IT,1.622
+"Home heating, office hours",wind_cheap,CH,1.477
+"Home heating, office hours",wind_cheap,AT,1.764
+"Home heating, office hours",wind_cheap,DE,1.498
+"Home heating, office hours",wind_cheap,FR,1.687
+"Home heating, office hours",wind_cheap,IT,1.477
+"Home heating, office hours",french_nuclear_half,CH,1.463
+"Home heating, office hours",french_nuclear_half,AT,1.742
+"Home heating, office hours",french_nuclear_half,DE,1.44
+"Home heating, office hours",french_nuclear_half,FR,1.665
+"Home heating, office hours",french_nuclear_half,IT,1.515
+"Home heating, office hours",sun_dear,CH,1.462
+"Home heating, office hours",sun_dear,AT,1.713
+"Home heating, office hours",sun_dear,DE,1.379
+"Home heating, office hours",sun_dear,FR,1.658
+"Home heating, office hours",sun_dear,IT,1.476
+"Home heating, office hours",electric_0,CH,1.346
+"Home heating, office hours",electric_0,AT,1.725
+"Home heating, office hours",electric_0,DE,1.396
+"Home heating, office hours",electric_0,FR,2.444
+"Home heating, office hours",electric_0,IT,1.365
+Heat pumps,swiss_nuclear,CH,1.753
+Heat pumps,swiss_nuclear,AT,1.882
+Heat pumps,swiss_nuclear,DE,1.554
+Heat pumps,swiss_nuclear,FR,1.9
+Heat pumps,swiss_nuclear,IT,1.797
+Heat pumps,co2_250,CH,1.832
+Heat pumps,co2_250,AT,1.939
+Heat pumps,co2_250,DE,1.684
+Heat pumps,co2_250,FR,1.889
+Heat pumps,co2_250,IT,1.846
+Heat pumps,swiss_wind_10,CH,1.723
+Heat pumps,swiss_wind_10,AT,1.87
+Heat pumps,swiss_wind_10,DE,1.553
+Heat pumps,swiss_wind_10,FR,1.898
+Heat pumps,swiss_wind_10,IT,1.781
+Heat pumps,base,CH,1.715
+Heat pumps,base,AT,1.873
+Heat pumps,base,DE,1.553
+Heat pumps,base,FR,1.897
+Heat pumps,base,IT,1.78
+Heat pumps,co2_80,CH,1.667
+Heat pumps,co2_80,AT,1.806
+Heat pumps,co2_80,DE,1.433
+Heat pumps,co2_80,FR,1.852
+Heat pumps,co2_80,IT,1.707
+Heat pumps,sun_cheap,CH,1.786
+Heat pumps,sun_cheap,AT,1.964
+Heat pumps,sun_cheap,DE,1.668
+Heat pumps,sun_cheap,FR,1.937
+Heat pumps,sun_cheap,IT,1.824
+Heat pumps,swiss_pv_25,CH,1.688
+Heat pumps,swiss_pv_25,AT,1.886
+Heat pumps,swiss_pv_25,DE,1.551
+Heat pumps,swiss_pv_25,FR,1.897
+Heat pumps,swiss_pv_25,IT,1.775
+Heat pumps,rate_8,CH,1.621
+Heat pumps,rate_8,AT,1.789
+Heat pumps,rate_8,DE,1.418
+Heat pumps,rate_8,FR,1.854
+Heat pumps,rate_8,IT,1.671
+Heat pumps,hydrogen,CH,1.58
+Heat pumps,hydrogen,AT,1.574
+Heat pumps,hydrogen,DE,1.524
+Heat pumps,hydrogen,FR,1.565
+Heat pumps,hydrogen,IT,1.572
+Heat pumps,electric_30,CH,1.714
+Heat pumps,electric_30,AT,1.902
+Heat pumps,electric_30,DE,1.587
+Heat pumps,electric_30,FR,1.897
+Heat pumps,electric_30,IT,1.719
+Heat pumps,grid_x2,CH,1.768
+Heat pumps,grid_x2,AT,1.813
+Heat pumps,grid_x2,DE,1.655
+Heat pumps,grid_x2,FR,1.826
+Heat pumps,grid_x2,IT,1.808
+Heat pumps,wind_cheap,CH,1.727
+Heat pumps,wind_cheap,AT,1.912
+Heat pumps,wind_cheap,DE,1.551
+Heat pumps,wind_cheap,FR,1.808
+Heat pumps,wind_cheap,IT,1.776
+Heat pumps,french_nuclear_half,CH,1.702
+Heat pumps,french_nuclear_half,AT,1.856
+Heat pumps,french_nuclear_half,DE,1.533
+Heat pumps,french_nuclear_half,FR,1.726
+Heat pumps,french_nuclear_half,IT,1.748
+Heat pumps,sun_dear,CH,1.63
+Heat pumps,sun_dear,AT,1.726
+Heat pumps,sun_dear,DE,1.403
+Heat pumps,sun_dear,FR,1.777
+Heat pumps,sun_dear,IT,1.624
+Heat pumps,electric_0,CH,1.511
+Heat pumps,electric_0,AT,1.698
+Heat pumps,electric_0,DE,1.389
+Heat pumps,electric_0,FR,1.858
+Heat pumps,electric_0,IT,1.538
